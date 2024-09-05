@@ -5,6 +5,7 @@ MAKE SURE TO DISABLE FIREWALL SOMETIMES, IT MAY BLOCK TRACERT
 ALSO MAKE SURE NETWORK VM SETTINGS ARE SET TO BRIDGED NOT NAT
 
 commands used:
+
 ping (domain name or ipv4/6 address)
 
 tracert (brings up a >, then input either a domain name or an ip address)
