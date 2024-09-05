@@ -8,7 +8,7 @@ commands used:
 
 ping (domain name or ipv4/6 address)
 
-tracert (brings up a >, then input either a domain name or an ip address)
+tracert (traces te routers a packet has to travel through to get to a destination, brings up a >, then input either a domain name or an ip address)
 
 nslookup (looks up the ip address associated with a domain)
 
