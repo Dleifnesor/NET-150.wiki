@@ -6,7 +6,9 @@ ALSO MAKE SURE NETWORK VM SETTINGS ARE SET TO BRIDGED NOT NAT
 
 commands used:
 ping (domain name or ipv4/6 address)
+
 tracert (brings up a >, then input either a domain name or an ip address)
+
 nslookup (looks up the ip address associated with a domain)
 
 Problems encountered: i couldn't ping the default gateway over wifi for some reason so i connected my laptop to ethernet and i was able to ping the default gateway, (I have no idea why tbh)
