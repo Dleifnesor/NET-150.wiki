@@ -1,4 +1,5 @@
 ipconfig/all arp-a [ip address]
+
 Default gateway: 184.171.144.250
 
 MAC address of my own machine:  70-66-55-BF-F3-C7
