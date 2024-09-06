@@ -2,6 +2,7 @@ ipconfig/all
 Default gateway: 184.171.144.250
 
 MAC address of my own machine:  70-66-55-BF-F3-C7
+
 Mac address of the Default gateway router: 00-00-5e-00-01-64
 ![image](https://github.com/user-attachments/assets/c824591e-9a53-409f-a554-501b2d7a47d9)
 
