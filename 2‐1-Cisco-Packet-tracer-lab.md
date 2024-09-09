@@ -7,6 +7,10 @@ hovering givevs you a condensed list of info for that specific device
 packet tracer is a program which allows for the visualization of network configurations, it allows for expirimentation and optimization of 
 networks
 
+in this lab I had to set up a small LAN with 6 PC's 3 of each being connected to a network switch, I had to be able to ping from one PC to another
+![image](https://github.com/user-attachments/assets/6fcb8860-d26b-4418-9066-ebf2240d79ef)
+
+
 LAN - (local area network)
 WAN - (Wide area network)
 PAN - (Personal area network like bluetooth)
