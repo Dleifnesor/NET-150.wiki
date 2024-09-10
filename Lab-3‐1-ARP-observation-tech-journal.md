@@ -3,6 +3,9 @@ a LAN allows connections of devices on the same local network
 devices on a LAN can communicate "NIC to NIC"
 in a LAN, NIC's will only pay attention to packets with it's own MAC address as the destination address
 
+when a packet is being routed through networks to get to the destination IP address, the destination MAC address changes as it 
+travels, the source and destination IP address stays the same.
+
 commands used: 
 
 ping (ip address) -- sends a packet to test if a packet can be recieved and confirmed to an address
