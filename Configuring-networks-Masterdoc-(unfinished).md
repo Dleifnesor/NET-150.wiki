@@ -1,0 +1,1 @@
+to connect and network multiple endpoint devices, they must share a default gateway, have non conflicting IP addresses, and most importantly be directly connected to a network, even if they need to hop to another node like a router.
