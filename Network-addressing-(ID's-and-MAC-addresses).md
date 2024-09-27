@@ -5,7 +5,7 @@ mac address: unique to every network adapter (street address)
 
 IP address:
 a 32 bit number, displayed as 4 8-bit number sets
-example: 1000-1010-0111-0100-1101-0010-1000-1010
+example: 10001010-01110100-11010010-10001010
 
 MAC address:
 
