@@ -6,3 +6,4 @@ a slash (/) is used to separate the address and the prefix length
 
 ***
 [VLSM-Table.pdf](https://github.com/user-attachments/files/17215153/VLSM-Table.pdf)
+***
