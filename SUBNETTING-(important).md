@@ -5,5 +5,5 @@ The address is followed by a number that represents the number of bits beginning
 a slash (/) is used to separate the address and the prefix length
 
 ***
-[VLSM-Table.pdf](https://github.com/user-attachments/files/17215153/VLSM-Table.pdf)
+![{060245BA-7A75-434B-89D4-BE4F415C4B44}](https://github.com/user-attachments/assets/2f17b488-d77d-4ad8-8549-e21b24fc5ce9)
 ***
