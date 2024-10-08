@@ -8,4 +8,5 @@ ping (ip address) -- sends a packet to test if a packet can be recieved and conf
 
 arp -a -- works on both linux and windows(shows the mac addresses of connected network devices)
 
-ip -s -s neigh flush all -- linux (flushes the ARP cache)
+arp -d (windows) ip -s -s neigh flush all (linux) flushes the ARP cache
+
