@@ -12,14 +12,19 @@ DHCP server – run a service to assign and track IP addresses
 ## DHCP Initialization Operations fall into four phases:
 
 o Discover: Client attempts to discover a DHCP server
+
 o Offer: IP lease offer from server to client
+
 o Request: Client requests to use the IP lease sent by the server
-o Acknowledgement: Server sends acknowledgement to client that the
-lease was accepted.
-• These stages are often abbreviated as DORA for discovery, offer, request, and acknowledgement
+
+o Acknowledgement: Server sends acknowledgement to client that the lease was accepted.
+
+These stages are often abbreviated as DORA for discovery, offer, request, and acknowledgement
 
 With just DO, an attacker could spoof lot’s of DHCP requests
+
 o Without a confirmation process, the server would assign all the available IP’s
+
 o That means legitimate clients can’t get IP’s – aka Denial-of- Service!
 
 ***
