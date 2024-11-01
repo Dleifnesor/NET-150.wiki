@@ -1,6 +1,6 @@
 # Dynamic Host Configuration Protocol
 
-* gives leased IP addresses to a network 
+gives leased IP addresses to endpoint devices (like phones or computers)
 
 used to dynamically (automatic) assign IP addresses to host
 (Also includes additional network configuration)
