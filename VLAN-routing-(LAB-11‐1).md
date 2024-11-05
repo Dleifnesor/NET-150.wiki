@@ -1,3 +1,6 @@
+Packet tracer file: https://drive.google.com/file/d/1BOYRavfhW2H1Cg9Qc7X7s65v5oLofoZg/view?usp=sharing
+
+
 To configure VLANs in cisco packet tracer, first open the switch configuration and enter the VLAN number and Name 
 
 
