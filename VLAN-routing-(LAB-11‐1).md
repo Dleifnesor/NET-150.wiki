@@ -1,4 +1,6 @@
 To configure VLANs in cisco packet tracer, first open the switch configuration and enter the VLAN number and Name 
+
+
 ![{91570FA7-DA79-440F-BBE9-9110264C4FE3}](https://github.com/user-attachments/assets/15e20921-47f1-44a9-90d2-53c79860c5d7)
 
 To ensure that each PC assigned to a VLAN can only communicate with others in that VLAN, make sure that the connected port is not the default VLAN ID, for my Packet tracer file I had each PC in Accounting have the VLAN ID of 30
