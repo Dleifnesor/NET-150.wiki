@@ -9,6 +9,8 @@ for example, the PC on the 3rd floor is connected to Fa3
 ![{92043E06-40C0-4321-A606-CD62A9F8EADD}](https://github.com/user-attachments/assets/0eb22f9c-2c2e-449a-8fe2-791bb7d53c6b)
 
 To make the Traffic for VLAN ID 30 get to other floors, the ports where switches connect to other floors switches must be 'trunk' ports
+
+
 ![{C677B7C4-4FDA-4D0C-ACCB-71780E2BB592}](https://github.com/user-attachments/assets/b0585adc-e556-479b-8ca0-d7c1b5b3d0e4)
 
 repeat this process of interconnecting ports on switches, making sure to have each port have a VLAN specified.
