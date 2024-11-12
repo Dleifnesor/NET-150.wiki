@@ -16,7 +16,7 @@ Benefits of Wireless networks
 ***
 
 
-##Physical Layer Technologies
+## Physical Layer Technologies
 
 DSSS (802.11 b)
 
@@ -57,7 +57,7 @@ Privacy
 
 ***
 
-###SSID
+### SSID
 
 Stands for Service Set ID
 
