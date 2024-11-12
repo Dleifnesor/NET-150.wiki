@@ -1,3 +1,5 @@
+[completed Lab] (https://drive.google.com/file/d/1hxcC1ZlJ3zHEi_nqEdihgjsgcAWTyRJi/view?usp=sharing)
+
 To configure a Wireless LAN, first a wireless router must be enabled, and configured
 
 to do this, you must first understand how many devices you expect to be connected, and what your use case would be for the router itself
