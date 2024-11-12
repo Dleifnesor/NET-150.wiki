@@ -1,4 +1,4 @@
-[completed Lab] (https://drive.google.com/file/d/1hxcC1ZlJ3zHEi_nqEdihgjsgcAWTyRJi/view?usp=sharing)
+[completed Lab](https://drive.google.com/file/d/1hxcC1ZlJ3zHEi_nqEdihgjsgcAWTyRJi/view?usp=sharing)
 
 To configure a Wireless LAN, first a wireless router must be enabled, and configured
 
