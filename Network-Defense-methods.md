@@ -188,4 +188,25 @@ Encrypting wireless transmission (like WPA2)
 
 Encrypting packet when application doesn’t support it (IPSEC)
 
-Integrity
+
+***
+
+# DDOS
+
+Common DoS Methods:
+
+• Resource Exhaustion: Make so many requests that the service can’t keep up
+
+o E.g. Have thousands of systems repeatedly download a large file from a web server
+
+o Flood a switch with fake source MAC addresses
+
+o Send 100’s of complex queries to a database server
+
+• Bandwidth Exhaustion:
+
+o Only so many 1’s and 0’s can cross a network connection. If an attacker is able to generate enough traffic, the bandwidth will be used up
+
+A DOS attack using DNS amplification
+
+![{36F1181A-C4E2-4827-A150-36E23C383A48}](https://github.com/user-attachments/assets/3728a20f-c231-4bf5-a174-81c485c98b14)
