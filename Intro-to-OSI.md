@@ -28,8 +28,11 @@ Ipv6 - xx:xx:xx:xx:xx:xx 0-9, A-F
 Dividing protocols into layers helps to manage the complexity of a network into separate processes 
 
 Data link - mac addresses 
-internet - IP
+
+network - IP
+
 DNS - application
+
 TCP, UDP - transport
 
 Layered models assist in protocol design, as protocols that operate at a specific layer have defined information that they act upon and a defined interface to the layers above and below
