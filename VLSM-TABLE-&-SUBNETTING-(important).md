@@ -38,7 +38,6 @@ CIDR Notation | Subnet Mask | Number of Hosts | Number of Subnets
 </ul>
 <hr>
 <blockquote>
-<p><strong>Tip:</strong> Practice makes perfect. Regularly work through subnetting problems to build speed and accuracy.</p>
 </blockquote></body></html><!--EndFragment-->
 </body>
 </html>
